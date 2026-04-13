@@ -1,0 +1,55 @@
+.taskItem {
+  border-left: 4px solid #007bff;
+  margin-bottom: 15px;
+}
+
+.taskHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.taskHeader h3 {
+  font-size: 18px;
+  flex: 1;
+}
+
+.taskHeader h3.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.dueDate {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.actions button {
+  font-size: 12px;
+  padding: 6px 12px;
+}

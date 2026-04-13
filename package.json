@@ -1,0 +1,19 @@
+{
+  "name": "todo-pro",
+  "version": "1.0.0",
+  "description": "Gestor de Tareas Personal con React, Django y PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "todo",
+    "tasks",
+    "django",
+    "react",
+    "postgresql",
+    "jwt"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
